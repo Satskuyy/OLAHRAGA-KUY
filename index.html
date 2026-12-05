@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Home | OLAHRAGA KUY</title>
+    <link rel="icon" href="assets/icons" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap bar">
+        <a class="logo" href="index.html">
+          <img src="assets/icons/olahraga.png" alt="Logo OLAHRAGA KUY" height="40" />
+          OLAHRAGA
+          <span>KUY</span>
+        </a>
+        <nav id="nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="activities.html">Activities</a>
+          <a href="calculator.html">Calculator</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="tools">
+          <button id="theme" class="ic" aria-label="Ganti tema">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <button id="burger" class="ic" aria-label="Buka menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="wrap">
+          <h1>
+            OLAHRAGA
+            <span>KUY</span>
+          </h1>
+          <p class="tag">Gerak Lebih Aktif, Hidup Lebih Sehat!</p>
+          <p class="lead">
+            Hitung performa lari, kalori, BMI, dan target latihanmu di satu
+            tempat. Hasil tersimpan otomatis sebagai riwayat, jadi progresmu
+            mudah dipantau.
+          </p>
+          <a class="btn" href="calculator.html">
+            Mulai Sekarang
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a class="btn ghost" href="activities.html">Lihat Aktivitas</a>
+        </div>
+      </section>
+      <section class="wrap sec">
+        <h2>Fitur Utama</h2>
+        <div class="grid">
+          <a class="card feat reveal" href="calculator.html#f-run">
+            <i class="fa-solid fa-gauge-high"></i>
+            <h3>Kecepatan Lari</h3>
+            <p>Hitung km/jam, pace, dan estimasi waktu target.</p>
+          </a>
+          <a class="card feat reveal" href="calculator.html#f-cal">
+            <i class="fa-solid fa-fire"></i>
+            <h3>Kalori Terbakar</h3>
+            <p>Estimasi kalori dengan nilai MET tiap aktivitas.</p>
+          </a>
+          <a class="card feat reveal" href="calculator.html#f-bmi">
+            <i class="fa-solid fa-weight-scale"></i>
+            <h3>BMI</h3>
+            <p>Cek indeks massa tubuh dan kategorinya.</p>
+          </a>
+          <a class="card feat reveal" href="calculator.html#f-goal">
+            <i class="fa-solid fa-bullseye"></i>
+            <h3>Target Latihan</h3>
+            <p>Susun pace target dan beban latihan mingguan.</p>
+          </a>
+        </div>
+      </section>
+      <section class="wrap sec">
+        <div class="card cta reveal">
+          <h2>Cocok untuk pemula</h2>
+          <p>
+            Dirancang untuk pelajar, mahasiswa, dan siapa saja yang ingin
+            memulai gaya hidup sehat. Semua perhitungan berjalan di browser,
+            tanpa akun dan tanpa instalasi.
+          </p>
+          <a class="btn" href="calculator.html">Buka Kalkulator</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <b>OLAHRAGA KUY</b>
+        – Gerak Lebih Aktif, Hidup Lebih Sehat!
+        <br />
+        <small>
+          © 2026 OLAHRAGA KUY. Dibuat sebagai proyek web interaktif.
+        </small>
+      </div>
+    </footer>
+    <div id="toast" role="status"></div>
+    <script src="js/storage.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

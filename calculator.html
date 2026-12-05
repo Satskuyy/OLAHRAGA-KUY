@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sport Calculator | OLAHRAGA KUY</title>
+    <link rel="icon" href="assets/icons/olahraga.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap bar">
+        <a class="logo" href="index.html">
+          <img src="assets/icons/olahraga.png" alt="Logo OLAHRAGA KUY" height="40" />
+          OLAHRAGA
+          <span>KUY</span>
+        </a>
+        <nav id="nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="activities.html">Activities</a>
+          <a href="calculator.html">Calculator</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="tools">
+          <button id="theme" class="ic" aria-label="Ganti tema">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <button id="burger" class="ic" aria-label="Buka menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="wrap sec">
+        <h1>Sport Calculator</h1>
+        <p class="lead">Isi data, tekan Hitung, dan hasil muncul otomatis.</p>
+        <div class="grid two">
+          <form class="card calc" id="f-run" novalidate>
+            <h3>
+              <i class="fa-solid fa-gauge-high"></i>
+              Kecepatan Lari
+            </h3>
+            <div class="field">
+              <label for="d">Jarak (km)</label>
+              <input
+                id="d"
+                name="d"
+                type="text"
+                inputmode="decimal"
+                placeholder="mis. 5"
+                autocomplete="off"
+              />
+            </div>
+            <div class="field">
+              <label for="t">Waktu (menit)</label>
+              <input
+                id="t"
+                name="t"
+                type="text"
+                inputmode="decimal"
+                placeholder="mis. 30"
+                autocomplete="off"
+              />
+            </div>
+            <div class="field">
+              <label for="tg">Target jarak, opsional (km)</label>
+              <input
+                id="tg"
+                name="tg"
+                type="text"
+                inputmode="decimal"
+                placeholder="mis. 10"
+                autocomplete="off"
+              />
+            </div>
+            <div class="row">
+              <button class="btn" type="submit">Hitung</button>
+              <button class="btn ghost" type="button" data-reset>Reset</button>
+            </div>
+            <div class="res" aria-live="polite"></div>
+          </form>
+          <form class="card calc" id="f-cal" novalidate>
+            <h3>
+              <i class="fa-solid fa-fire"></i>
+              Kalori Terbakar
+            </h3>
+            <div class="field">
+              <label for="bb">Berat badan (kg)</label>
+              <input
+                id="bb"
+                name="bb"
+                type="text"
+                inputmode="decimal"
+                placeholder="mis. 60"
+                autocomplete="off"
+              />
+            </div>
+            <div class="field">
+              <label for="act">Aktivitas</label>
+              <select id="act" name="act">
+                <option value="3.5">Jalan santai</option>
+                <option value="7.0">Jogging</option>
+                <option value="9.8">Lari cepat</option>
+                <option value="7.5">Bersepeda</option>
+                <option value="6.0">Berenang</option>
+                <option value="5.0">Gym / latihan beban</option>
+                <option value="7.0">Sepak bola</option>
+                <option value="4.0">Bola voli</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="dur">Durasi (menit)</label>
+              <input
+                id="dur"
+                name="dur"
+                type="text"
+                inputmode="decimal"
+                placeholder="mis. 45"
+                autocomplete="off"
+              />
+            </div>
+            <div class="row">
+              <button class="btn" type="submit">Hitung</button>
+              <button class="btn ghost" type="button" data-reset>Reset</button>
+            </div>
+            <div class="res" aria-live="polite"></div>
+          </form>
+          <form class="card calc" id="f-bmi" novalidate>
+            <h3>
+              <i class="fa-solid fa-weight-scale"></i>
+              Kalkulator BMI
+            </h3>
+            <div class="field">
+              <label for="bb">Berat badan (kg)</label>
+              <input
+                id="bb"
+                name="bb"
+                type="text"
+                inputmode="decimal"
+                placeholder="mis. 60"
+                autocomplete="off"
+              />
+            </div>
+            <div class="field">
+              <label for="tb">Tinggi badan (cm)</label>
+              <input
+                id="tb"
+                name="tb"
+                type="text"
+                inputmode="decimal"
+                placeholder="mis. 170"
+                autocomplete="off"
+              />
+            </div>
+            <div class="row">
+              <button class="btn" type="submit">Hitung</button>
+              <button class="btn ghost" type="button" data-reset>Reset</button>
+            </div>
+            <div class="res" aria-live="polite"></div>
+          </form>
+          <form class="card calc" id="f-goal" novalidate>
+            <h3>
+              <i class="fa-solid fa-bullseye"></i>
+              Target Latihan
+            </h3>
+            <div class="field">
+              <label for="d">Jarak target (km)</label>
+              <input
+                id="d"
+                name="d"
+                type="text"
+                inputmode="decimal"
+                placeholder="mis. 10"
+                autocomplete="off"
+              />
+            </div>
+            <div class="field">
+              <label for="t">Waktu target (menit)</label>
+              <input
+                id="t"
+                name="t"
+                type="text"
+                inputmode="decimal"
+                placeholder="mis. 55"
+                autocomplete="off"
+              />
+            </div>
+            <div class="field">
+              <label for="fr">Frekuensi per minggu (kali)</label>
+              <input
+                id="fr"
+                name="fr"
+                type="text"
+                inputmode="decimal"
+                placeholder="mis. 3"
+                autocomplete="off"
+              />
+            </div>
+            <div class="row">
+              <button class="btn" type="submit">Hitung</button>
+              <button class="btn ghost" type="button" data-reset>Reset</button>
+            </div>
+            <div class="res" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+      <section class="wrap sec" id="dashboard">
+        <h2>Dashboard</h2>
+        <div class="grid stats">
+          <div class="card stat">
+            <b id="s-n">0</b>
+            <span>Total perhitungan</span>
+          </div>
+          <div class="card stat">
+            <b id="s-k">0</b>
+            <span>Total kalori (kkal)</span>
+          </div>
+          <div class="card stat">
+            <b id="s-p">–</b>
+            <span>Pace terbaik (menit/km)</span>
+          </div>
+          <div class="card stat">
+            <b id="s-b">–</b>
+            <span>BMI terakhir</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Grafik kalori terbakar (7 terakhir)</h3>
+          <canvas id="chart" height="220"></canvas>
+        </div>
+      </section>
+      <section class="wrap sec">
+        <div class="between">
+          <h2>Riwayat Perhitungan</h2>
+          <button class="btn ghost" id="clear">
+            <i class="fa-solid fa-trash"></i>
+            Hapus Riwayat
+          </button>
+        </div>
+        <ul id="hist" class="hist"></ul>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <b>OLAHRAGA KUY</b>
+        – Gerak Lebih Aktif, Hidup Lebih Sehat!
+        <br />
+        <small>
+          © 2026 OLAHRAGA KUY. Dibuat sebagai proyek web interaktif.
+        </small>
+      </div>
+    </footer>
+    <div id="toast" role="status"></div>
+    <script src="js/storage.js"></script>
+    <script src="js/calculator.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

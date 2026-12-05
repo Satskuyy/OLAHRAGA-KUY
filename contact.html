@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact | OLAHRAGA KUY</title>
+    <link rel="icon" href="assets/icons/olahraga.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap bar">
+        <a class="logo" href="index.html">
+          <img src="assets/icons/olahraga.png" alt="Logo OLAHRAGA KUY" height="40" />
+          OLAHRAGA
+          <span>KUY</span>
+        </a>
+        <nav id="nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="activities.html">Activities</a>
+          <a href="calculator.html">Calculator</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="tools">
+          <button id="theme" class="ic" aria-label="Ganti tema">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <button id="burger" class="ic" aria-label="Buka menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="wrap sec">
+        <h1>Hubungi Kami</h1>
+        <div class="grid two">
+          <article class="card reveal">
+            <h3>Pembuat Website</h3>
+            <p>
+              Satya Guna Wardhana
+              <br />
+              Teknik Informatika, Universitas Indraprasta PGRI
+            </p>
+            <p>
+              <i class="fa-solid fa-envelope"></i>
+              satskuyyy@.olahragakuy.com
+            </p>
+            <h3>Media Sosial</h3>
+            <p class="soc">
+              <a
+                href="https://www.instagram.com/@satyagnwrdn"
+                target="_blank"
+                rel="noopener"
+                aria-label="Instagram"
+              >
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a
+                href="https://www.youtube.com/@halobang4782"
+                target="_blank"
+                rel="noopener"
+                aria-label="YouTube"
+              >
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+              <a
+                href="https://www.tiktok.com/@dirtysat_"
+                target="_blank"
+                rel="noopener"
+                aria-label="TikTok"
+              >
+                <i class="fa-brands fa-tiktok"></i>
+              </a>
+              <a
+                href="https://github.com/Satskuyy"
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </p>
+          </article>
+          <form class="card reveal" id="contactForm" novalidate>
+            <h3>Kirim Pesan atau Saran</h3>
+            <div class="field">
+              <label for="cn">Nama</label>
+              <input id="cn" type="text" autocomplete="name" />
+            </div>
+            <div class="field">
+              <label for="ce">Email</label>
+              <input id="ce" type="email" autocomplete="email" />
+            </div>
+            <div class="field">
+              <label for="cm">Pesan atau saran</label>
+              <textarea id="cm" rows="5"></textarea>
+            </div>
+            <p class="err" id="cerr"></p>
+            <button class="btn" type="submit">
+              <i class="fa-solid fa-paper-plane"></i>
+              Kirim
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <b>OLAHRAGA KUY</b>
+        – Gerak Lebih Aktif, Hidup Lebih Sehat!
+        <br />
+        <small>
+          © 2026 OLAHRAGA KUY. Dibuat sebagai proyek web interaktif.
+        </small>
+      </div>
+    </footer>
+    <div id="toast" role="status"></div>
+    <script src="js/storage.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
