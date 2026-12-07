@@ -1,21 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+/* Palet: Ice Blue 60% (latar), Ocean 30% (tombol, judul), aksen 10% */
 :root {
-  --n: #39ff14;
-  --on: #000;
-  --bg: #0a0a0a;
-  --bg2: #151515;
-  --fg: #f5f5f5;
-  --mut: #a3a3a3;
-  --bd: #2a2a2a;
-  --err: #ff5c5c;
+  --n: #6db3f2;
+  --on: #08203a;
+  --acc: #4fc3f7;
+  --bg: #0a1a2c;
+  --bg2: #10263d;
+  --fg: #e8f1fb;
+  --mut: #9db5cc;
+  --bd: #1e3a57;
+  --err: #ff6b6b;
 }
 [data-theme="light"] {
-  --n: #13a53a;
-  --on: #fff;
-  --bg: #f5f7f4;
-  --bg2: #fff;
-  --fg: #0d0d0d;
-  --mut: #555;
-  --bd: #d9e0d6;
+  --n: #174a7c;
+  --on: #ffffff;
+  --acc: #2b9ad8;
+  --bg: #e3eef9;
+  --bg2: #f4f9fe;
+  --fg: #0e2a47;
+  --mut: #4b6580;
+  --bd: #c5d8ec;
   --err: #c62828;
 }
 * {
@@ -28,7 +33,7 @@ html {
 }
 body {
   font:
-    16px/1.65 Inter,
+    16px/1.65 "Plus Jakarta Sans",
     sans-serif;
   background: var(--bg);
   color: var(--fg);
@@ -48,10 +53,10 @@ h2,
 h3,
 .logo,
 .stat b {
-  font-family: "Barlow Condensed", sans-serif;
-  line-height: 1.05;
-  text-transform: uppercase;
-  letter-spacing: 0.02em;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
 }
 h1 {
   font-size: clamp(2.4rem, 6vw, 3.6rem);
@@ -108,8 +113,8 @@ nav {
   gap: 6px;
 }
 nav a {
-  padding: 8px 14px;
-  border-radius: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
   font-weight: 500;
   transition: 0.2s;
 }
@@ -139,20 +144,6 @@ nav a.on {
 #burger {
   display: none;
 }
-.hero {
-  padding: 110px 0 100px;
-  background:
-    linear-gradient(90deg, #000 35%, #000a),
-    url(../assets/images/hero.svg) center/cover;
-  color: #fff;
-}
-.hero h1 {
-  font-size: clamp(3rem, 9vw, 6rem);
-}
-.hero h1 span,
-.hero .tag {
-  color: #39ff14;
-}
 .tag {
   font-size: 1.4rem;
   font-weight: 600;
@@ -163,14 +154,11 @@ nav a.on {
   color: var(--mut);
   margin-bottom: 1.4rem;
 }
-.hero .lead {
-  color: #ddd;
-}
 .btn {
   display: inline-block;
   padding: 12px 24px;
   border: 2px solid var(--n);
-  border-radius: 10px;
+  border-radius: 999px;
   background: var(--n);
   color: var(--on);
   font:
@@ -193,10 +181,6 @@ nav a.on {
   border-color: var(--n);
   color: var(--n);
 }
-.hero .btn.ghost {
-  color: #fff;
-  border-color: #fff6;
-}
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -209,7 +193,7 @@ nav a.on {
 .card {
   background: var(--bg2);
   border: 1px solid var(--bd);
-  border-radius: 14px;
+  border-radius: 24px;
   padding: 22px;
   transition: 0.25s;
 }
@@ -431,14 +415,58 @@ footer {
     opacity: 1;
     transform: none;
   }
-  .logo {
-  display: flex;
-  align-items: center;
-  gap: 8px;
 }
 
+/* ---------- Hero ---------- */
+.hero {
+  padding: 96px 0 88px;
+  text-align: center;
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      color-mix(in srgb, var(--acc) 25%, transparent),
+      transparent 65%
+    ),
+    var(--bg);
+}
+.hero h1 {
+  font-size: clamp(3rem, 9vw, 5.5rem);
+  color: var(--n);
+  position: relative;
+  left: -10px;
+}
+.hero h1 span {
+  color: var(--acc);
+}
+.hero .tag {
+  color: var(--fg);
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.hero .lead {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ---------- Tampilan umum ---------- */
+.card {
+  box-shadow: 0 8px 28px rgba(23, 74, 124, 0.1);
+}
+.box {
+  border-color: var(--acc);
+}
+.box b,
+.ben,
+.hist i {
+  color: var(--acc);
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
 .logo img {
   height: 40px;
   width: auto;
-}
 }
